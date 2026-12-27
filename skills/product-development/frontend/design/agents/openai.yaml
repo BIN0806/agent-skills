@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design a frontend"
+  short_description: "Compare visual drafts and build a new frontend"
+  default_prompt: "Use $design to explore three directions for my app, then build and refine the one I select."

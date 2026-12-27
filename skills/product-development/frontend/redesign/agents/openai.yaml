@@ -1,0 +1,4 @@
+interface:
+  display_name: "Redesign a frontend"
+  short_description: "Audit an existing UI and compare redesign drafts"
+  default_prompt: "Use $redesign to audit my current interface, show three alternatives, and refine the one I select while preserving working features."

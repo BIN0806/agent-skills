@@ -3,6 +3,7 @@ import json
 import os
 import re
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -25,7 +26,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_all_branches(self):
         skills, groups = inventory()
-        self.assertEqual(len(skills), 37)
+        self.assertEqual(len(skills), 39)
         for key in groups:
             folder = self.project / key.replace("/", "-")
             folder.mkdir()
@@ -71,6 +72,30 @@ class CatalogTests(unittest.TestCase):
         (root / "learning").symlink_to(self.project)
         self.run_tool("-c", "learning", ok=False)
         self.assertFalse((self.project / "lessons").exists())
+
+    def test_frontend(self):
+        skills, groups = inventory()
+        self.assertEqual(groups["product-development/frontend"], {"design", "redesign"})
+        self.assertTrue({"design", "redesign"} <= groups["product-development"])
+        self.run_tool("-c", "frontend")
+        previews = []
+        for letter in "ABC":
+            draft = self.project / (letter + ".html")
+            draft.write_text(f"<title>{letter} &amp; details</title><p>Example</p>")
+            previews.append(draft)
+        boards = []
+        for name in ("design", "redesign"):
+            folder = self.project / ".agents" / skills[name].relative_to(ROOT)
+            out = self.project / (name + ".html")
+            cmd = [sys.executable, folder / "scripts/compare.py", *previews, "-o", out]
+            subprocess.run(cmd, check=True)
+            page = out.read_text()
+            self.assertEqual(page.count("<iframe sandbox"), 3)
+            self.assertIn("A &amp; details", page)
+            self.assertIn("BIN0806/ultimate-ui-frontend", (folder / "SKILL.md").read_text())
+            self.assertNotEqual(subprocess.run(cmd, capture_output=True).returncode, 0)
+            boards.append(page)
+        self.assertEqual(*boards)
 
     def test_docs(self):
         for f in ("README.md", "SKILLS.md", "skills/README.md"):

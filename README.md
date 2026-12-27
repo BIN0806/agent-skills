@@ -1,11 +1,13 @@
 # Agent skills
 
-Choose a workflow, then install the whole collection or a single branch in your project. The catalog has **37 distinct skills**. Shared skills keep one canonical path across collections.
+Choose a workflow, then install the whole collection or a single branch in your project. The catalog has **39 distinct skills**. Shared skills keep one canonical path across collections.
 
 | Goal | Install | First request |
 | --- | --- | --- |
 | Study a topic | [Learning](skills/learning/) | `$learn Quiz me on database recovery. Resume from my last mistake.` |
 | Plan a new project | [Planning](skills/product-development/planning/) | `$plan-project Scope an order book replay tool and define the first acceptance test.` |
+| Design a frontend | [Frontend](skills/product-development/frontend/) | `$design Create a mobile-first course browser for my students.` |
+| Refresh a frontend | [Frontend](skills/product-development/frontend/) | `$redesign Simplify the lesson screen. Preserve saved progress.` |
 | Build a feature | [Product development](skills/product-development/) | `$build Add replay by timestamp and test out-of-order input.` |
 | Prepare a PR | [Pull requests](skills/product-development/pull-requests/) | `$prepare-pr Draft a summary, test evidence and rollout risks.` |
 | Practice an interview | [Interview preparation](skills/interview-preparation/) | `$interview-copilot Walk me through a concurrent cache problem.` |
@@ -25,6 +27,22 @@ Run these commands from the catalog clone with Python 3.9+ and Git. Replace the 
 ```
 
 The installer walks every branch below a selection. Use a full path like `product-development/planning`, a unique short name like `planning`, a skill name like `prepare-pr`, or `all`. Repeated selections form a union. Each skill keeps its canonical path under `.agents/skills/`, including shared helpers from other branches. Existing identical copies are reused. Conflicting versions stop the installation before copying. Project copies stay independent so a catalog sync cannot overwrite local customizations.
+
+## Design and redesign
+
+Both commands use [ultimate-ui-frontend](https://github.com/BIN0806/ultimate-ui-frontend). They read the relevant guides through GitHub or a local checkout. For offline work, point Codex at a local copy.
+
+```sh
+# Just this project, from the catalog clone
+./install.sh -c frontend ~/projects/example
+
+# Or install both globally for Codex CLI
+npx skills add BIN0806/agent-skills -a codex -g --skill design --skill redesign
+```
+
+1. Start with `$design` for a new UI or `$redesign` for an existing one. The latter first audits the screen and records which behaviors must survive.
+2. Answer only the questions the project leaves open. Compare three rendered options by default. Switch viewport sizes in the offline HTML viewer, choose a direction and paste the feedback into chat.
+3. Ask for a new round, mix details or approve a direction. Codex then implements the choice, saves project preferences and checks the result. For hands-off selection, say “Pick the strongest option and build it.”
 
 ## Personal defaults and GitHub sync
 
@@ -140,6 +158,8 @@ Vision is adapted from [kunchenguid/vision](https://github.com/kunchenguid/visio
 | Matt Pocock, experimental workflows | The eight `in-progress` skills include the software factory, chief-of-staff wiki, Claude background handoff, TypeScript dependency-cruiser setup, recurring workflow design and article-writing processes. Their status and purpose are recorded in `sources.json`. |
 
 ## Change log
+
+- Added a Frontend branch with design and redesign workflows and a portable comparison viewer.
 
 - Added recursive category installs, global routing and optional Mac sync. Added `learn`, `plan-project` and `build`.
 

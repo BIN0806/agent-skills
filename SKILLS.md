@@ -1,6 +1,6 @@
 # Skills quick reference
 
-Use this page to choose a skill, open its instructions, and copy an invocation. The catalog contains 37 skills, including Matt Pocock's adapted workflows. Each link below opens its complete entrypoint.
+Use this page to choose a skill, open its instructions, and copy an invocation. The catalog contains 39 skills, including Matt Pocock's adapted workflows. Each link below opens its complete entrypoint.
 
 ## Find and invoke a skill
 
@@ -54,6 +54,15 @@ Use this page to choose a skill, open its instructions, and copy an invocation. 
 | [plan-delivery](skills/product-development/planning/plan-delivery/SKILL.md) | Write a spec, dependency-aware tickets or a decision map. | `$plan-delivery Turn our agreed feature into small verifiable tickets.` |
 | [plan-project](skills/product-development/planning/plan-project/SKILL.md) | Turn an idea into scope, decisions and acceptance tests. | `$plan-project Plan a local SQL validator.` |
 | [task-handoff](skills/product-development/planning/task-handoff/SKILL.md) | Capture decisions, progress, and the next action. | `$task-handoff Summarize what is ready and what remains.` |
+
+### Frontend
+
+| Skill | When to use it | Example prompt |
+| --- | --- | --- |
+| [design](skills/product-development/frontend/design/SKILL.md) | Start a new UI and choose between rendered directions before implementation. | `$design Create a dashboard for exploring market liquidity. Show three options.` |
+| [redesign](skills/product-development/frontend/redesign/SKILL.md) | Audit and refresh a working UI while protecting its behavior. | `$redesign Make this order form easier to scan. Preserve shortcuts and validation.` |
+
+Both use [ultimate-ui-frontend](https://github.com/BIN0806/ultimate-ui-frontend). Ask for a mix like “B's layout with C's typography and a denser table.” Use `design-change` for software architecture and `prototype-design` to test a single interaction.
 
 ### Implementation
 

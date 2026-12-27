@@ -15,13 +15,14 @@ The whole collection also includes [research-topic](research-and-documentation/r
 
 ## [Product development](product-development/)
 
-`-c product-development` installs 30 skills.
+`-c product-development` installs 32 skills.
 
 | Branch | Skills in this folder | Also installed |
 | --- | --- | --- |
 | [requirements](product-development/requirements/) | [clarify-requirements](product-development/requirements/clarify-requirements/SKILL.md), [interrogate](product-development/requirements/interrogate/SKILL.md), [vision](product-development/requirements/vision/SKILL.md) | — |
 | [architecture](product-development/architecture/) | [blast-radius](product-development/architecture/blast-radius/SKILL.md), [design-change](product-development/architecture/design-change/SKILL.md), [model-domain](product-development/architecture/model-domain/SKILL.md), [prototype-design](product-development/architecture/prototype-design/SKILL.md) | — |
 | [planning](product-development/planning/) | [parallel-work](product-development/planning/parallel-work/SKILL.md), [plan-delivery](product-development/planning/plan-delivery/SKILL.md), [plan-project](product-development/planning/plan-project/SKILL.md), [task-handoff](product-development/planning/task-handoff/SKILL.md) | [clarify-requirements](product-development/requirements/clarify-requirements/SKILL.md), [design-change](product-development/architecture/design-change/SKILL.md), [model-domain](product-development/architecture/model-domain/SKILL.md), [prototype-design](product-development/architecture/prototype-design/SKILL.md) |
+| [frontend](product-development/frontend/) | [design](product-development/frontend/design/SKILL.md), [redesign](product-development/frontend/redesign/SKILL.md) | — |
 | [implementation](product-development/implementation/) | [build](product-development/implementation/build/SKILL.md), [lean-change](product-development/implementation/lean-change/SKILL.md), [typescript-boundaries](product-development/implementation/typescript-boundaries/SKILL.md), [unslop](product-development/implementation/unslop/SKILL.md) | [diagnose-bug](product-development/debugging/diagnose-bug/SKILL.md), [prepare-pr](product-development/pull-requests/prepare-pr/SKILL.md), [review-change](product-development/code-review/review-change/SKILL.md), [verify-behavior](product-development/verification/verify-behavior/SKILL.md) |
 | [debugging](product-development/debugging/) | [diagnose-bug](product-development/debugging/diagnose-bug/SKILL.md), [systematic-debugging](product-development/debugging/systematic-debugging/SKILL.md), [trace-code](product-development/debugging/trace-code/SKILL.md) | — |
 | [performance](product-development/performance/) | [benchmark-performance](product-development/performance/benchmark-performance/SKILL.md) | — |

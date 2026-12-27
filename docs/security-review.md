@@ -1,6 +1,6 @@
 # Catalog security and validation review
 
-The following review covers the original 34 skills. Manifest paths reflect their new locations. The three coordinating skills, installer, global instructions and sync tools are outside this historical scan.
+The following review covers the original 34 skills. Manifest paths reflect their new locations. The coordinating skills, frontend skills and viewer, installer, global instructions and sync tools are outside this historical scan.
 
 Reviewed on 2026-11-26 with SkillSpector 2.12.0 using --no-llm and manual source review.
 
