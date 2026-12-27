@@ -484,7 +484,7 @@
       "repo": "https://github.com/kunchenguid/vision",
       "commit": "acf4d656188e55ce9633774e4d0c848e9ae49a02",
       "attribution": "Kun Chen",
-      "license": "skills/vision/LICENSE",
+      "license": "skills/product-development/requirements/vision/LICENSE",
       "entries": [
         {
           "path": "skills/vision/SKILL.md",
@@ -727,6 +727,9 @@
     }
   ],
   "original_skills": [
+    "build",
+    "learn",
+    "plan-project",
     "blast-radius",
     "how",
     "interrogate",

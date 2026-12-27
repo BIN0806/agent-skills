@@ -1,0 +1,43 @@
+{
+  "learning": [
+    "research-topic"
+  ],
+  "product-development": [
+    "write-technical-docs"
+  ],
+  "product-development/planning": [
+    "clarify-requirements",
+    "design-change",
+    "model-domain",
+    "prototype-design"
+  ],
+  "product-development/implementation": [
+    "diagnose-bug",
+    "verify-behavior",
+    "review-change",
+    "prepare-pr"
+  ],
+  "product-development/code-review": [
+    "prepare-pr",
+    "verify-behavior"
+  ],
+  "product-development/pull-requests": [
+    "review-change",
+    "verify-behavior",
+    "verification-before-completion"
+  ],
+  "learning/practice": [
+    "teach-topic"
+  ],
+  "interview-preparation/walkthrough": [
+    "blast-radius"
+  ],
+  "interview-preparation/solutions": [
+    "interrogate",
+    "systematic-debugging",
+    "unslop",
+    "verification-before-completion",
+    "vision",
+    "teach-topic"
+  ]
+}
