@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f3ee" />
+  <title>Ultimate UI &amp; Frontend — Visual Aesthetics &amp; Textures Gallery</title>
+  <link rel="stylesheet" href="assets/gallery.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to gallery</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <a class="brand-title" href="../README.md">ultimate-ui-frontend</a>
+        <p class="brand-subtitle">Interactive reference gallery for 22 overall aesthetics, 22 surface treatments, and compatible pairings.</p>
+      </div>
+
+      <div class="header-controls">
+        <button type="button" id="theme-toggle" class="ghost-btn" aria-pressed="false">
+          Switch to dark studio
+        </button>
+      </div>
+    </div>
+
+    <div class="tablist-wrap">
+      <div class="tablist" role="tablist" aria-label="Gallery catalogs">
+        <button type="button" role="tab" id="tab-aesthetics" aria-selected="true" tabindex="0" data-panel="panel-aesthetics">
+          Overall Aesthetics <span class="count-tag">22</span>
+        </button>
+        <button type="button" role="tab" id="tab-textures" aria-selected="false" tabindex="-1" data-panel="panel-textures">
+          Backgrounds &amp; Textures <span class="count-tag">22</span>
+        </button>
+        <button type="button" role="tab" id="tab-combinations" aria-selected="false" tabindex="-1" data-panel="panel-combinations">
+          Compatible Combinations
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-shell">
+    <!-- Panel 1: Catalog A -->
+    <section id="panel-aesthetics" role="tabpanel" aria-labelledby="tab-aesthetics" class="tab-panel">
+      <div class="panel-header">
+        <div>
+          <h1>Catalog A: Overall UI Aesthetics</h1>
+          <p class="panel-desc">
+            Every specimen renders the same 8 interface parts—navigation, background, card, heading, supporting copy, input, button, and accent—so structural and typographic differences stand out immediately.
+          </p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter aesthetics by category">
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All (22)</button>
+          <button type="button" class="filter-pill" data-filter="geometric" aria-pressed="false">Geometric</button>
+          <button type="button" class="filter-pill" data-filter="quiet" aria-pressed="false">Quiet &amp; Material</button>
+          <button type="button" class="filter-pill" data-filter="tactile" aria-pressed="false">Tactile &amp; Heritage</button>
+          <button type="button" class="filter-pill" data-filter="retro" aria-pressed="false">Retro &amp; Futuristic</button>
+        </div>
+      </div>
+
+      <div id="aesthetics-grid" class="specimen-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- Panel 2: Catalog B -->
+    <section id="panel-textures" role="tabpanel" aria-labelledby="tab-textures" class="tab-panel" hidden>
+      <div class="panel-header">
+        <div>
+          <h1>Catalog B: 22 Surface &amp; Background Treatments</h1>
+          <p class="panel-desc">
+            Lightweight CSS, SVG, and pre-baked Canvas surface treatments. Pair selectively with an overall aesthetic and always protect foreground text contrast (&gt;= 4.5:1).
+          </p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter textures by technique">
+          <button type="button" class="filter-pill is-active" data-tex-filter="all" aria-pressed="true">All (22)</button>
+          <button type="button" class="filter-pill" data-tex-filter="tactile" aria-pressed="false">Tactile &amp; Organic</button>
+          <button type="button" class="filter-pill" data-tex-filter="optical" aria-pressed="false">Optical &amp; Atmospheric</button>
+          <button type="button" class="filter-pill" data-tex-filter="grid" aria-pressed="false">Grids &amp; Print</button>
+          <button type="button" class="filter-pill" data-tex-filter="digital" aria-pressed="false">Digital &amp; Algorithmic</button>
+        </div>
+      </div>
+
+      <div id="textures-grid" class="texture-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- Panel 3: Compatible Combinations -->
+    <section id="panel-combinations" role="tabpanel" aria-labelledby="tab-combinations" class="tab-panel" hidden>
+      <div class="panel-header">
+        <div>
+          <h1>Compatible Aesthetic + Surface Composer</h1>
+          <p class="panel-desc">
+            Test how an overall Catalog A aesthetic layers over a Catalog B background treatment while keeping the 8 interface specimen parts legible and coherent.
+          </p>
+        </div>
+      </div>
+
+      <div class="presets-row" aria-label="Recommended combinations">
+        <span class="presets-label">Curated pairings:</span>
+        <div id="preset-buttons" class="preset-list"></div>
+      </div>
+
+      <div class="composer-shell">
+        <aside class="composer-controls" aria-label="Combination controls">
+          <div class="control-group">
+            <label for="select-aesthetic">Overall Aesthetic (Catalog A)</label>
+            <select id="select-aesthetic"></select>
+          </div>
+          <div class="control-group">
+            <label for="select-texture">Surface Treatment (Catalog B)</label>
+            <select id="select-texture"></select>
+          </div>
+          <div id="pairing-guidance" class="pairing-guidance" aria-live="polite"></div>
+        </aside>
+
+        <div class="composer-stage-wrap">
+          <div id="composer-stage" class="composer-stage"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Part of <a href="../README.md">ultimate-ui-frontend</a> (MIT License). Catalog A recipes trace to <code>upstream/ui-frontend</code> (<code>design-styles</code>); procedural texture techniques incorporate <code>heydamir/unslop</code> (CC BY 4.0) performance safeguards.
+    </p>
+  </footer>
+
+  <script src="assets/gallery.js"></script>
+</body>
+</html>

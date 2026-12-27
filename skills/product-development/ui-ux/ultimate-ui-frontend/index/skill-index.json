@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0.0",
+  "spec": "https://agentskills.io/specification",
+  "local_skills": [
+    {
+      "name": "ultimate-ui-frontend",
+      "path": "SKILL.md",
+      "category": "ui-ux",
+      "role": "orchestration-skill",
+      "use_when": [
+        "new-ui-creation",
+        "visual-redesign",
+        "anti-ai-slop-audit",
+        "design-discovery",
+        "aesthetics-and-textures",
+        "ux-psychology-and-forms",
+        "motion-and-animation",
+        "design-systems-and-tokens",
+        "ui-copywriting"
+      ],
+      "skip_when": [
+        "backend-only-task",
+        "database-migration-only"
+      ],
+      "delegates_to": [
+        "aesthetics/GUIDE.md",
+        "backgrounds-and-textures/GUIDE.md",
+        "ux-psychology/GUIDE.md",
+        "motion-and-animation/GUIDE.md",
+        "design-systems/GUIDE.md",
+        "copywriting/GUIDE.md",
+        "anti-ai-slop/GUIDE.md"
+      ]
+    }
+  ],
+  "domain_guides": [
+    {
+      "name": "aesthetics",
+      "path": "aesthetics/GUIDE.md",
+      "category": "aesthetics",
+      "role": "routing-skill",
+      "use_when": [
+        "new-branded-website",
+        "landing-page",
+        "aesthetic-selection",
+        "art-direction",
+        "major-visual-redesign"
+      ],
+      "skip_when": [
+        "routine-bug-fix",
+        "backend-task",
+        "locked-existing-design-system"
+      ],
+      "delegates_to": [
+        "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/11-ai-agent-skills-workflows/skills/design-styles/SKILL.md",
+        "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+      ]
+    },
+    {
+      "name": "backgrounds-and-textures",
+      "path": "backgrounds-and-textures/GUIDE.md",
+      "category": "backgrounds-and-textures",
+      "role": "specialized-skill",
+      "use_when": [
+        "surface-treatment",
+        "background-texture",
+        "gradient-or-grain-effect",
+        "svg-or-canvas-backdrop"
+      ],
+      "skip_when": [
+        "plain-surface-preferred",
+        "dense-operational-table-cell",
+        "backend-task"
+      ],
+      "delegates_to": [
+        "backgrounds-and-textures/selection-guide.md",
+        "https://github.com/heydamir/unslop/blob/main/skills/unslop/references/effects.md"
+      ]
+    },
+    {
+      "name": "ux-psychology",
+      "path": "ux-psychology/GUIDE.md",
+      "category": "ux-psychology",
+      "role": "routing-skill",
+      "use_when": [
+        "user-flows",
+        "forms-and-validation",
+        "onboarding",
+        "navigation-architecture",
+        "cognitive-load-audit",
+        "waiting-and-feedback"
+      ],
+      "skip_when": [
+        "static-color-swatch-change",
+        "pure-text-animation-effect",
+        "backend-task"
+      ],
+      "delegates_to": [
+        "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/11-ai-agent-skills-workflows/skills/ux-principles/SKILL.md"
+      ]
+    },
+    {
+      "name": "motion-and-animation",
+      "path": "motion-and-animation/GUIDE.md",
+      "category": "motion-and-animation",
+      "role": "orchestration-skill",
+      "use_when": [
+        "micro-interactions",
+        "modal-drawer-popover-transitions",
+        "spring-physics",
+        "scroll-or-drag-gestures",
+        "kinetic-text-routing",
+        "reduced-motion-audit"
+      ],
+      "skip_when": [
+        "keyboard-only-shortcuts",
+        "high-frequency-all-day-toolbars",
+        "static-copy-or-palette-edit"
+      ],
+      "delegates_to": [
+        "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-ux-animation",
+        "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/11-ai-agent-skills-workflows/skills/ux-principles/SKILL.md",
+        "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/11-ai-agent-skills-workflows/skills/text-animations/SKILL.md"
+      ]
+    },
+    {
+      "name": "design-systems",
+      "path": "design-systems/GUIDE.md",
+      "category": "design-systems",
+      "role": "specialized-skill",
+      "use_when": [
+        "authoring-design-md",
+        "extracting-design-tokens",
+        "theming-light-dark",
+        "adapting-refero-or-brand-reference"
+      ],
+      "skip_when": [
+        "one-off-static-prototype-without-reuse",
+        "copywriting-only"
+      ],
+      "delegates_to": [
+        "design-systems/DESIGN.template.md",
+        "https://styles.refero.design",
+        "https://github.com/VoltAgent/awesome-design-md"
+      ]
+    },
+    {
+      "name": "copywriting",
+      "path": "copywriting/GUIDE.md",
+      "category": "copywriting",
+      "role": "routing-skill",
+      "use_when": [
+        "landing-page-headlines",
+        "product-descriptions",
+        "onboarding-copy",
+        "microcopy-and-button-labels",
+        "error-messages",
+        "removing-ai-writing-cliches"
+      ],
+      "skip_when": [
+        "css-or-animation-tuning-only",
+        "quoting-verbatim-legal-or-lyrics"
+      ],
+      "delegates_to": [
+        "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/11-ai-agent-skills-workflows/skills/unslop-writing/SKILL.md",
+        "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/11-ai-agent-skills-workflows/skills/unslop-writing/scripts/clean.py"
+      ]
+    },
+    {
+      "name": "anti-ai-slop",
+      "path": "anti-ai-slop/GUIDE.md",
+      "category": "anti-ai-slop",
+      "role": "orchestration-skill",
+      "use_when": [
+        "generic-ai-ui-audit",
+        "redesign-cleanup",
+        "removing-purple-gradients-glows-blobs",
+        "redline-9-pass-polish"
+      ],
+      "skip_when": [
+        "backend-task",
+        "already-crafted-ui-needing-feature-addition-only"
+      ],
+      "delegates_to": [
+        "https://github.com/heydamir/unslop",
+        "https://www.murphmaxxing.com/vault/20-ui-tricks-fix-ai-slop-website",
+        "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/02-visual-design-aesthetics/anti-slop-visual-craft.md"
+      ]
+    }
+  ],
+  "upstream_skills": [
+    {
+      "name": "design-styles",
+      "location": "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/11-ai-agent-skills-workflows/skills/design-styles/SKILL.md",
+      "source": "BIN0806/ui-frontend",
+      "scope": "22 named visual aesthetic recipes + 7-step page craft workflow"
+    },
+    {
+      "name": "ux-principles",
+      "location": "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/11-ai-agent-skills-workflows/skills/ux-principles/SKILL.md",
+      "source": "BIN0806/ui-frontend",
+      "scope": "58 UX and interaction/motion principles with numeric thresholds"
+    },
+    {
+      "name": "text-animations",
+      "location": "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/11-ai-agent-skills-workflows/skills/text-animations/SKILL.md",
+      "source": "BIN0806/ui-frontend",
+      "scope": "18 kinetic typography effects (do not activate for routine button hovers)"
+    },
+    {
+      "name": "unslop-writing",
+      "location": "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/11-ai-agent-skills-workflows/skills/unslop-writing/SKILL.md",
+      "source": "BIN0806/ui-frontend",
+      "scope": "14 AI-writing slop signs, 6-step rewrite loop, clean.py Unicode/DOCX sanitizer"
+    },
+    {
+      "name": "charles-ux-animation",
+      "location": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-ux-animation",
+      "source": "LemonFace0309/charles-skills",
+      "scope": "6-question interaction motion craft, recipes.md, techniques.md"
+    },
+    {
+      "name": "unslop",
+      "location": "https://github.com/heydamir/unslop/tree/main/skills/unslop",
+      "source": "heydamir/unslop",
+      "scope": "9-pass redline audit and redesign workflow + snapshot/story scripts"
+    },
+    {
+      "name": "frontend-design",
+      "location": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "source": "anthropics/skills",
+      "scope": "Studio art direction, distinctive visual POV, two-pass design planning"
+    },
+    {
+      "name": "impeccable",
+      "location": "https://github.com/pbakaus/impeccable",
+      "source": "pbakaus/impeccable",
+      "scope": "24 frontend steering/audit commands and 63 deterministic slop/quality rules"
+    },
+    {
+      "name": "web-design-guidelines",
+      "location": "https://github.com/vercel-labs/agent-skills",
+      "source": "vercel-labs/agent-skills",
+      "scope": "100+ accessibility, forms, i18n, and web UI compliance checks"
+    },
+    {
+      "name": "react-best-practices",
+      "location": "https://github.com/vercel-labs/agent-skills",
+      "source": "vercel-labs/agent-skills",
+      "scope": "70 React and Next.js performance optimization rules across 8 priority tiers"
+    }
+  ]
+}

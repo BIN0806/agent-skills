@@ -1,6 +1,6 @@
 # Skills quick reference
 
-Use this page to choose a skill, open its instructions, and copy an invocation. The catalog contains 39 skills, including Matt Pocock's adapted workflows. Each link below opens its complete entrypoint.
+Use this page to choose a skill, open its instructions, and copy an invocation. The catalog contains 40 skills, including Matt Pocock's adapted workflows and the self-contained `ultimate-ui-frontend` UI/UX knowledge base. Each link below opens its complete entrypoint.
 
 ## Find and invoke a skill
 
@@ -63,6 +63,12 @@ Use this page to choose a skill, open its instructions, and copy an invocation. 
 | [redesign](skills/product-development/frontend/redesign/SKILL.md) | Audit and refresh a working UI while protecting its behavior. | `$redesign Make this order form easier to scan. Preserve shortcuts and validation.` |
 
 Both use [ultimate-ui-frontend](https://github.com/BIN0806/ultimate-ui-frontend). Ask for a mix like “B's layout with C's typography and a denser table.” Use `design-change` for software architecture and `prototype-design` to test a single interaction.
+
+### UI/UX
+
+| Skill | When to use it | Example prompt |
+| --- | --- | --- |
+| [ultimate-ui-frontend](skills/product-development/ui-ux/ultimate-ui-frontend/SKILL.md) | Self-contained UI/UX knowledge kit covering visual aesthetics, 22 surface textures, UX laws, motion, tokens, and anti-AI-slop checks. | `$ultimate-ui-frontend Select an aesthetic, surface texture, and QA criteria for this dashboard.` |
 
 ### Implementation
 
@@ -153,6 +159,7 @@ Both use [ultimate-ui-frontend](https://github.com/BIN0806/ultimate-ui-frontend)
 | Interview practice | `interview-copilot` → `interrogate` → `ponytail` → `verification-before-completion` |
 | Existing repository change | `trace-code` → `design-change` when needed → `lean-change` → `review-change` → `verify-behavior` |
 | Idea to implementation | `clarify-requirements` → `plan-delivery` when needed → `lean-change` → `verify-behavior` → `review-change` → `prepare-pr` |
+| New frontend or visual redesign | `design` or `redesign` (backed by `ultimate-ui-frontend`) → `verify-behavior` → `review-change` |
 | Project direction | `vision`, then apply the approved vision during later design work |
 | Wrong answer or timeout | `systematic-debugging` → `verify-behavior` |
 | Difficult application bug | `diagnose-bug` → `verify-behavior` → `review-change` |

@@ -26,7 +26,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_all_branches(self):
         skills, groups = inventory()
-        self.assertEqual(len(skills), 39)
+        self.assertEqual(len(skills), 40)
         for key in groups:
             folder = self.project / key.replace("/", "-")
             folder.mkdir()

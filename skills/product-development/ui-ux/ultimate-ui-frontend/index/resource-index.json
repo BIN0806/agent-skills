@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-26",
+  "resources": [
+    {
+      "id": "ui-frontend",
+      "name": "UI & Frontend Design Skill Repository (BIN0806/ui-frontend)",
+      "category": "knowledge-base",
+      "type": "external-repository",
+      "source": "https://github.com/BIN0806/ui-frontend",
+      "entrypoint": "https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/README.md",
+      "use_when": [
+        "design-styles",
+        "ux-principles",
+        "text-animations",
+        "unslop-writing",
+        "typography",
+        "layout-and-composition",
+        "design-systems",
+        "frontend-engineering",
+        "website-inspiration"
+      ],
+      "skip_when": [
+        "backend-only-task"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "4a974f5a2681d21ea1580c0d595fc7b53e4aa76a",
+      "verification_status": "verified",
+      "license": "No root LICENSE file (source origin: kenisbuilding.com/resources)",
+      "local_reference": "upstream/README.md"
+    },
+    {
+      "id": "charles-ux-animation",
+      "name": "Charles UX & Animation",
+      "category": "motion-and-animation",
+      "type": "external-skill",
+      "source": "https://github.com/LemonFace0309/charles-skills",
+      "entrypoint": "skills/design/charles-ux-animation/SKILL.md",
+      "use_when": [
+        "interaction-motion",
+        "micro-interactions",
+        "component-transitions",
+        "motion-timing-and-easing",
+        "spring-physics",
+        "choreography",
+        "gestures",
+        "motion-accessibility",
+        "perceived-performance"
+      ],
+      "skip_when": [
+        "backend-only-task",
+        "static-texture-selection",
+        "prose-copywriting-only"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "eb7d9e6a53767f55640c108218640a6230e5324c",
+      "verification_status": "verified",
+      "license": "MIT",
+      "local_reference": "motion-and-animation/GUIDE.md"
+    },
+    {
+      "id": "unslop",
+      "name": "Unslop",
+      "category": "anti-ai-slop",
+      "type": "external-skill",
+      "source": "https://github.com/heydamir/unslop",
+      "entrypoint": "skills/unslop/SKILL.md",
+      "use_when": [
+        "anti-ai-slop",
+        "visual-audit",
+        "redesign",
+        "spacing-color-type-cleanup",
+        "story-video-capture"
+      ],
+      "skip_when": [
+        "backend-only-task",
+        "greenfield-with-locked-design-md"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "86c7e48a902b3ebab404a79489efdf16ae068773",
+      "verification_status": "verified",
+      "license": "CC-BY-4.0",
+      "local_reference": "anti-ai-slop/GUIDE.md"
+    },
+    {
+      "id": "anthropic-frontend-design",
+      "name": "Anthropic Frontend Design",
+      "category": "aesthetics",
+      "type": "external-skill",
+      "source": "https://github.com/anthropics/skills",
+      "entrypoint": "skills/frontend-design/SKILL.md",
+      "use_when": [
+        "new-ui",
+        "distinctive-visual-direction",
+        "branded-landing-page",
+        "art-direction"
+      ],
+      "skip_when": [
+        "routine-bug-fix",
+        "strict-existing-design-system",
+        "backend-only-task"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "verification_status": "verified",
+      "license": "Apache-2.0",
+      "local_reference": "aesthetics/art-direction.md"
+    },
+    {
+      "id": "murphmaxxing-20-ui-tricks",
+      "name": "20 Niche UI Tricks to Fix an AI Slop Website",
+      "category": "anti-ai-slop",
+      "type": "external-guide",
+      "source": "https://www.murphmaxxing.com/vault/20-ui-tricks-fix-ai-slop-website",
+      "entrypoint": "https://www.murphmaxxing.com/vault/20-ui-tricks-fix-ai-slop-website",
+      "use_when": [
+        "anti-ai-slop",
+        "landing-page-refinement",
+        "quick-visual-audit"
+      ],
+      "skip_when": [
+        "backend-only-task",
+        "complex-app-architecture"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "http-200-2026-12-26",
+      "verification_status": "verified",
+      "license": "CC-BY-4.0 (derived from heydamir/unslop)",
+      "local_reference": "anti-ai-slop/visual-anti-patterns.md"
+    },
+    {
+      "id": "watermelon-ui",
+      "name": "Watermelon UI",
+      "category": "components",
+      "type": "component-library",
+      "source": "https://ui.watermelon.sh",
+      "entrypoint": "https://ui.watermelon.sh/llms.txt",
+      "use_when": [
+        "react-components",
+        "landing-page-blocks",
+        "saas-dashboards",
+        "shadcn-registry",
+        "mcp-component-lookup"
+      ],
+      "skip_when": [
+        "non-react-static-site",
+        "zero-dependency-vanilla-ui"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "http-200-catalog-849-entries-2026-12-26",
+      "verification_status": "verified",
+      "license": "MIT",
+      "local_reference": "components/libraries/watermelon-ui.md"
+    },
+    {
+      "id": "cult-ui",
+      "name": "Cult UI",
+      "category": "components",
+      "type": "component-library",
+      "source": "https://cult-ui.com",
+      "entrypoint": "https://github.com/nolly-studio/cult-ui",
+      "use_when": [
+        "distinctive-shadcn-components",
+        "animated-cards-and-mockups",
+        "ai-sdk-ui-patterns"
+      ],
+      "skip_when": [
+        "non-react-project",
+        "plain-utilitarian-crud-table"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "verification_status": "verified",
+      "license": "MIT",
+      "local_reference": "components/libraries/cult-ui.md"
+    },
+    {
+      "id": "skipper-ui",
+      "name": "Skipper UI (Unregistered Typo of Skiper UI)",
+      "category": "components",
+      "type": "component-library",
+      "source": "https://skipper-ui.com",
+      "entrypoint": "https://skiper-ui.com",
+      "use_when": [],
+      "skip_when": [
+        "always-use-canonical-skiper-ui-com"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "whois-no-match-unregistered-2026-12-27",
+      "verification_status": "inaccessible",
+      "license": "Unregistered domain (use skiper-ui.com)",
+      "local_reference": "components/libraries/skipper-ui.md"
+    },
+    {
+      "id": "skiper-ui",
+      "name": "Skiper UI (Canonical Live Domain)",
+      "category": "components",
+      "type": "component-library",
+      "source": "https://skiper-ui.com",
+      "entrypoint": "https://skiper-ui.com/docs/quick-start",
+      "use_when": [
+        "uncommon-shadcn-components",
+        "niche-animation-patterns",
+        "scroll-and-cursor-interactions"
+      ],
+      "skip_when": [
+        "non-react-project",
+        "strictly-mit-only-without-pro-tiers"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "http-200-whois-2025-01-01-2026-12-27",
+      "verification_status": "verified",
+      "license": "Mixed (Free components + Paid Pro/Exclusive commercial tiers)",
+      "local_reference": "components/libraries/skipper-ui.md"
+    },
+    {
+      "id": "refero-styles",
+      "name": "Refero Styles",
+      "category": "design-systems",
+      "type": "design-system-reference",
+      "source": "https://styles.refero.design",
+      "entrypoint": "https://styles.refero.design",
+      "use_when": [
+        "reference-website-given",
+        "design-md-creation",
+        "design-tokens-study"
+      ],
+      "skip_when": [
+        "routine-bug-fix",
+        "copying-protected-brand-assets"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "http-200-2026-12-26",
+      "verification_status": "verified",
+      "license": "Proprietary platform service (extracted CSS references only; never copy trademarks or proprietary assets)",
+      "local_reference": "design-systems/design-documentation.md"
+    },
+    {
+      "id": "manus",
+      "name": "Manus",
+      "category": "inspiration-and-tools",
+      "type": "external-service",
+      "source": "https://manus.im",
+      "entrypoint": "https://manus.im",
+      "use_when": [
+        "optional-rapid-hosted-prototyping",
+        "end-to-end-mvp-exploration"
+      ],
+      "skip_when": [
+        "local-codebase-engineering",
+        "reusable-skill-authoring"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "http-200-2026-12-26",
+      "verification_status": "verified",
+      "license": "Proprietary hosted service (optional)",
+      "local_reference": "inspiration-and-tools/ai-builders.md"
+    },
+    {
+      "id": "agent-skills-spec",
+      "name": "Agent Skills Specification",
+      "category": "knowledge-base",
+      "type": "specification",
+      "source": "https://agentskills.io/specification",
+      "entrypoint": "https://agentskills.io/specification",
+      "use_when": [
+        "skill-authoring",
+        "skill-validation"
+      ],
+      "skip_when": [
+        "ui-implementation-only"
+      ],
+      "integration": "direct-reference",
+      "verified_commit": "http-200-2026-12-26",
+      "verification_status": "verified",
+      "license": "Open specification (agentskills/agentskills)",
+      "local_reference": "references/external-skills.md"
+    }
+  ]
+}

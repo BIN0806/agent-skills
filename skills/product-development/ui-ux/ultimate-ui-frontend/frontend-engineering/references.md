@@ -1,0 +1,6 @@
+# Frontend Engineering References
+
+- **Web Interface & Accessibility Guidelines (`100+` rules):** [`../upstream/ui-frontend/08-frontend-engineering/web-interface-and-a11y-guidelines.md`](https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/08-frontend-engineering/web-interface-and-a11y-guidelines.md) (`vercel-labs/agent-skills`, `impeccable`)
+- **React Performance & Rendering (`70` rules):** [`../upstream/ui-frontend/08-frontend-engineering/react-performance-and-rendering.md`](https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/08-frontend-engineering/react-performance-and-rendering.md)
+- **Browser Inspection & Live Debugging (`chrome-devtools-mcp`, `Agentation`):** [`../upstream/ui-frontend/08-frontend-engineering/browser-inspection-and-live-debugging.md`](https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/08-frontend-engineering/browser-inspection-and-live-debugging.md)
+- **3D / WebGL & `img2threejs`:** [`../upstream/ui-frontend/08-frontend-engineering/3d-webgl-and-img2threejs.md`](https://github.com/BIN0806/ui-frontend/blob/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a/08-frontend-engineering/3d-webgl-and-img2threejs.md)

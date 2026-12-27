@@ -724,6 +724,20 @@
           "note": "Use conditional context pointers, progressive disclosure, checkable completion and authoritative concise instructions."
         }
       ]
+    },
+    {
+      "repo": "https://github.com/BIN0806/ultimate-ui-frontend",
+      "commit": "4538e7fca32584fe3b39489b4e233287c0dfe33d",
+      "attribution": "Billy Nguyen",
+      "license": "licenses/ultimate-ui-frontend.txt",
+      "entries": [
+        {
+          "path": "README.md",
+          "disposition": "adapted",
+          "skill": "ultimate-ui-frontend",
+          "note": "Packaged as a single self-contained progressive-disclosure skill under skills/product-development/ui-ux/ultimate-ui-frontend/ (nested topic SKILL.md files converted to GUIDE.md; upstream BIN0806/ui-frontend references pinned at 4a974f5a2681d21ea1580c0d595fc7b53e4aa76a; external attributions preserved in references/LICENSES.md)."
+        }
+      ]
     }
   ],
   "original_skills": [
@@ -738,6 +752,7 @@
     "interview-copilot",
     "ponytail",
     "systematic-debugging",
+    "ultimate-ui-frontend",
     "unslop",
     "verification-before-completion"
   ]

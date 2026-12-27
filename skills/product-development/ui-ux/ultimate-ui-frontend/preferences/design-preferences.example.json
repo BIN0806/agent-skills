@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectName": "Kiln Ledger",
+  "productPurpose": "Track ceramic firing schedules, glaze recipes, and kiln maintenance logs for independent pottery studios.",
+  "targetAudience": "Ceramic studio managers and independent potters checking firing temperatures on tablets and desktop.",
+  "emotionalTone": [
+    "tactile",
+    "calm",
+    "exact"
+  ],
+  "surfaceMode": "operate",
+  "overallAesthetic": "wabi-sabi",
+  "secondaryAesthetics": [
+    "swiss-design"
+  ],
+  "backgroundTreatment": "12-paper-texture",
+  "colorPreferences": {
+    "neutralTemperature": "warm",
+    "primaryAccent": "#804e30",
+    "canvasBase": "#f6f3ec",
+    "constraints": "Keep operational schedule tables completely untextured behind text for >= 7:1 contrast."
+  },
+  "typographyPreferences": {
+    "displayFont": "Shippori Mincho",
+    "bodyFont": "Zen Kaku Gothic New",
+    "monoFont": "IBM Plex Mono",
+    "scriptLanguage": "en"
+  },
+  "appearanceMode": "light",
+  "motionIntensity": "restrained",
+  "referenceWebsites": [
+    "https://styles.refero.design"
+  ],
+  "existingDesignSystem": {
+    "hasDesignMd": true,
+    "designMdPath": "DESIGN.md",
+    "componentLibrary": "radix-primitives",
+    "animationStack": "css-transitions"
+  },
+  "approvedByUser": true,
+  "approvedAt": "2026-12-26",
+  "notes": "Apply warm paper grain strictly on landing/marketing header; keep kiln firing tables crisp flat neutral with tabular-nums."
+}

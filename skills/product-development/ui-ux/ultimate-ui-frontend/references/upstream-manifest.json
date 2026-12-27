@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "verified_at": "2026-12-26",
+  "submodules": [
+    {
+      "path": "upstream/ui-frontend",
+      "repository": "https://github.com/BIN0806/ui-frontend.git",
+      "branch": "main",
+      "pinned_commit": "4a974f5a2681d21ea1580c0d595fc7b53e4aa76a",
+      "commit_date": "2026-12-27T04:04:11Z",
+      "license": null,
+      "status": "verified",
+      "mode_in_agent_skills": "pinned-direct-reference"
+    }
+  ],
+  "direct_github_sources": [
+    {
+      "id": "charles-skills",
+      "repository": "https://github.com/LemonFace0309/charles-skills",
+      "subpath": "skills/design/charles-ux-animation",
+      "default_branch": "main",
+      "verified_commit": "eb7d9e6a53767f55640c108218640a6230e5324c",
+      "commit_date": "2026-12-25T23:39:53Z",
+      "license": "MIT",
+      "status": "verified"
+    },
+    {
+      "id": "unslop",
+      "repository": "https://github.com/heydamir/unslop",
+      "subpath": "skills/unslop",
+      "default_branch": "main",
+      "verified_commit": "86c7e48a902b3ebab404a79489efdf16ae068773",
+      "commit_date": "2026-12-26T17:09:36Z",
+      "license": "CC-BY-4.0",
+      "status": "verified"
+    },
+    {
+      "id": "anthropic-frontend-design",
+      "repository": "https://github.com/anthropics/skills",
+      "subpath": "skills/frontend-design",
+      "default_branch": "main",
+      "verified_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "commit_date": "2026-12-22T19:49:57Z",
+      "license": "Apache-2.0",
+      "status": "verified"
+    },
+    {
+      "id": "cult-ui",
+      "repository": "https://github.com/nolly-studio/cult-ui",
+      "subpath": "",
+      "default_branch": "main",
+      "verified_commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "commit_date": "2026-10-29T03:57:51Z",
+      "license": "MIT",
+      "status": "verified"
+    }
+  ],
+  "web_sources": [
+    {
+      "id": "murphmaxxing-20-ui-tricks",
+      "url": "https://www.murphmaxxing.com/vault/20-ui-tricks-fix-ai-slop-website",
+      "http_status": 200,
+      "status": "verified"
+    },
+    {
+      "id": "watermelon-ui",
+      "url": "https://ui.watermelon.sh",
+      "http_status": 200,
+      "status": "verified"
+    },
+    {
+      "id": "skipper-ui",
+      "url": "https://skipper-ui.com",
+      "http_status": null,
+      "status": "inaccessible",
+      "note": "Verified unregistered domain via VeriSign WHOIS (No match) and Wayback Machine (0 snapshots) on 2026-12-27; spelling typo for skiper-ui.com."
+    },
+    {
+      "id": "skiper-ui",
+      "url": "https://skiper-ui.com",
+      "http_status": 200,
+      "status": "verified",
+      "note": "Canonical live single-p domain registered 2025-01-01 (WHOIS & Wayback verified 2026-12-27)."
+    },
+    {
+      "id": "refero-styles",
+      "url": "https://styles.refero.design",
+      "http_status": 200,
+      "status": "verified"
+    },
+    {
+      "id": "manus",
+      "url": "https://manus.im",
+      "http_status": 200,
+      "status": "verified"
+    },
+    {
+      "id": "agent-skills-spec",
+      "url": "https://agentskills.io/specification",
+      "http_status": 200,
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/BIN0806/ultimate-ui-frontend/preferences/schema.json",
+  "title": "Target Project Design Preferences",
+  "description": "Persists approved visual direction, aesthetic pairing, surface treatment, typography, appearance mode, motion budget, and design system constraints inside a target project.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "projectName",
+    "productPurpose",
+    "targetAudience",
+    "surfaceMode",
+    "overallAesthetic",
+    "appearanceMode",
+    "motionIntensity",
+    "approvedByUser"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "projectName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "productPurpose": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Plain one-sentence statement of what the product does and for whom."
+    },
+    "targetAudience": {
+      "type": "string",
+      "minLength": 1
+    },
+    "emotionalTone": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "maxItems": 5,
+      "description": "Concrete descriptive adjectives (avoid vague words like clean or modern)."
+    },
+    "surfaceMode": {
+      "type": "string",
+      "enum": ["persuade", "operate", "read", "experience"]
+    },
+    "overallAesthetic": {
+      "type": "string",
+      "description": "Primary Catalog A aesthetic, custom system name, or 'existing-design-system'."
+    },
+    "secondaryAesthetics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional secondary aesthetics blended deliberately."
+    },
+    "backgroundTreatment": {
+      "type": ["string", "null"],
+      "description": "Optional Catalog B treatment slug (e.g. '12-paper-texture') or null for plain neutral surface."
+    },
+    "colorPreferences": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "neutralTemperature": {
+          "type": "string",
+          "enum": ["warm", "cool", "pure-neutral"]
+        },
+        "primaryAccent": {
+          "type": "string",
+          "description": "Hex or OKLCH accent color."
+        },
+        "canvasBase": {
+          "type": "string"
+        },
+        "constraints": {
+          "type": "string"
+        }
+      }
+    },
+    "typographyPreferences": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "displayFont": {
+          "type": "string"
+        },
+        "bodyFont": {
+          "type": "string"
+        },
+        "monoFont": {
+          "type": "string"
+        },
+        "scriptLanguage": {
+          "type": "string",
+          "description": "BCP-47 tag such as en, ja, ko, ar."
+        }
+      }
+    },
+    "appearanceMode": {
+      "type": "string",
+      "enum": ["light", "dark", "system-both"]
+    },
+    "motionIntensity": {
+      "type": "string",
+      "enum": ["none-instant", "restrained", "moderate", "choreographed"]
+    },
+    "referenceWebsites": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "existingDesignSystem": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "hasDesignMd": {
+          "type": "boolean"
+        },
+        "designMdPath": {
+          "type": ["string", "null"]
+        },
+        "componentLibrary": {
+          "type": ["string", "null"]
+        },
+        "animationStack": {
+          "type": "string",
+          "enum": ["css-transitions", "motion", "gsap", "animejs", "react-spring", "mixed"]
+        }
+      }
+    },
+    "approvedByUser": {
+      "type": "boolean"
+    },
+    "approvedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

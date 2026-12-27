@@ -1,6 +1,6 @@
 # Agent skills
 
-Choose a workflow, then install the whole collection or a single branch in your project. The catalog has **39 distinct skills**. Shared skills keep one canonical path across collections.
+Choose a workflow, then install the whole collection or a single branch in your project. The catalog has **40 distinct skills**. Shared skills keep one canonical path across collections.
 
 | Goal | Install | First request |
 | --- | --- | --- |
@@ -8,6 +8,7 @@ Choose a workflow, then install the whole collection or a single branch in your 
 | Plan a new project | [Planning](skills/product-development/planning/) | `$plan-project Scope an order book replay tool and define the first acceptance test.` |
 | Design a frontend | [Frontend](skills/product-development/frontend/) | `$design Create a mobile-first course browser for my students.` |
 | Refresh a frontend | [Frontend](skills/product-development/frontend/) | `$redesign Simplify the lesson screen. Preserve saved progress.` |
+| Explore UI/UX craft | [UI/UX](skills/product-development/ui-ux/) | `$ultimate-ui-frontend Choose a visual aesthetic, surface texture, and anti-AI-slop checklist.` |
 | Build a feature | [Product development](skills/product-development/) | `$build Add replay by timestamp and test out-of-order input.` |
 | Prepare a PR | [Pull requests](skills/product-development/pull-requests/) | `$prepare-pr Draft a summary, test evidence and rollout risks.` |
 | Practice an interview | [Interview preparation](skills/interview-preparation/) | `$interview-copilot Walk me through a concurrent cache problem.` |
@@ -30,7 +31,7 @@ The installer walks every branch below a selection. Use a full path like `produc
 
 ## Design and redesign
 
-Both commands use [ultimate-ui-frontend](https://github.com/BIN0806/ultimate-ui-frontend). They read the relevant guides through GitHub or a local checkout. For offline work, point Codex at a local copy.
+Both commands use [ultimate-ui-frontend](https://github.com/BIN0806/ultimate-ui-frontend). They read the relevant guides through GitHub or a local checkout. For an offline bundled copy, install `-c ui-ux` (or `--skill ultimate-ui-frontend`).
 
 ```sh
 # Just this project, from the catalog clone
@@ -159,6 +160,8 @@ Vision is adapted from [kunchenguid/vision](https://github.com/kunchenguid/visio
 
 ## Change log
 
+- Added `ultimate-ui-frontend` as a self-contained progressive-disclosure UI/UX knowledge skill under `skills/product-development/ui-ux/`.
+
 - Added a Frontend branch with design and redesign workflows and a portable comparison viewer.
 
 - Added recursive category installs, global routing and optional Mac sync. Added `learn`, `plan-project` and `build`.
@@ -166,6 +169,8 @@ Vision is adapted from [kunchenguid/vision](https://github.com/kunchenguid/visio
 - **2026-11-26.** Added Matt Pocock at `6f7f783`. Reviewed 39 upstream entrypoints, added 10 skills, and extended 8 existing skills. The collection now has 34 skills and 129 mapped source entrypoints, including the existing interview helpers and Vision. Existing source pins are retained.
 
 ## Sources and credits
+
+- [Billy Nguyen / ultimate-ui-frontend](https://github.com/BIN0806/ultimate-ui-frontend/tree/4538e7fca32584fe3b39489b4e233287c0dfe33d) — modular UI/UX knowledge repository, aesthetics/textures gallery, and domain guides (integrating [BIN0806/ui-frontend](https://github.com/BIN0806/ui-frontend/tree/4a974f5a2681d21ea1580c0d595fc7b53e4aa76a)). [MIT notice](licenses/ultimate-ui-frontend.txt).
 
 - [DietrichGebert / Ponytail](https://github.com/DietrichGebert/ponytail/tree/96608e078b2d5ea607c5c3b8b5a54d1c1fba6846) — simplicity, review and shortcut debt. [MIT notice](licenses/ponytail.txt).
 - [Lauren Tan / Poteto, pstack standalone mirror](https://github.com/q-qp-p/pstack/tree/a6342ded43a2437e3c664b46c2cff103787773fd) — engineering principles and specialist workflows; originally [Cursor pstack](https://github.com/cursor/plugins/tree/main/pstack). [MIT notice](licenses/pstack.txt).
